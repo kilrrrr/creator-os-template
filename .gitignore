@@ -1,0 +1,17 @@
+config/profile.*
+!config/profile.example.json
+.env*
+*.local.*
+__pycache__/
+*.pyc
+inbox/
+topics/
+briefs/
+decisions/
+drafts/
+audit/
+analytics/
+brain/
+business/
+delivery/
+.DS_Store

@@ -1,0 +1,30 @@
+{
+  "account": null,
+  "account_id": null,
+  "mode": "offline_demo",
+  "brief_timezone": "Asia/Shanghai",
+  "source_timezone": "America/Los_Angeles",
+  "brief_at": "07:30",
+  "cutoff_at": "07:15",
+  "report_language": "zh-CN",
+  "draft_language": "en",
+  "max_proactive_messages_per_day": 1,
+  "max_main_topics": 1,
+  "max_backup_topics": 1,
+  "max_decisions": 3,
+  "auto_publish": false,
+  "auto_reply": false,
+  "auto_contact": false,
+  "auto_pay": false,
+  "weights": {
+    "fit": 25,
+    "originality": 25,
+    "feasibility": 20,
+    "timing": 15,
+    "history": 10,
+    "lasting": 5
+  },
+  "min_coverage": 70,
+  "main": 75,
+  "backup": 65
+}

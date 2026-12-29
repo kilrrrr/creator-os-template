@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "demo": true,
+  "run_id": "2026-12-29:knowledge:01",
+  "agent_id": "knowledge",
+  "brief_date": "2026-12-29",
+  "window_start": "2026-12-28T01:15:00+08:00",
+  "window_end": "2026-12-29T01:15:00+08:00",
+  "collected_at": "2026-12-29T01:16:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "item_id": "demo-rl-01",
+      "kind": "experiment",
+      "title": "同一批评论按曝光和点赞排序，前十有多少重合？",
+      "source_type": "owner_note",
+      "source_ref": "demo://owner/ReplyLens",
+      "published_at": null,
+      "expires_at": null,
+      "claim": "提出可执行对照实验，结果未知",
+      "confidence": "to_verify",
+      "metrics": {"views": null, "likes": null, "followers": null},
+      "owner_minutes": 35,
+      "next_action": "固定样本并保存两张排序截图",
+      "risk": "不要把评论树中的回复点赞计入根评论"
+    },
+    {
+      "item_id": "demo-rl-02",
+      "kind": "experiment",
+      "title": "隐藏已回复评论树的操作演示",
+      "source_type": "owner_note",
+      "source_ref": "demo://owner/ReplyLens/hidden",
+      "published_at": null,
+      "expires_at": null,
+      "claim": "拟录屏检查列表是否跳动，结果未知",
+      "confidence": "to_verify",
+      "metrics": {},
+      "owner_minutes": 10,
+      "next_action": "对照开关前后的阅读位置",
+      "risk": "录屏时遮挡无关账号信息"
+    }
+  ],
+  "gaps": ["尚未实测"]
+}

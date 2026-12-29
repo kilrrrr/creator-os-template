@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "demo": true,
+  "record_type": "brief_index",
+  "brief_id": "demo:2026-12-29",
+  "cutoff": "2026-12-29T07:15:00+08:00",
+  "choices": {
+    "A": {"topic_id": "demo-rl-sort", "source_ids": ["demo-rl-01"], "scope": "test_plan", "minutes": 35},
+    "B": {"topic_id": "demo-rl-hide", "source_ids": ["demo-rl-02"], "scope": "test_plan", "minutes": 10}
+  },
+  "missing_inputs": ["analytics", "receivables"],
+  "delivery_state": "draft",
+  "decision_state": "pending",
+  "external_actions_allowed": false
+}
